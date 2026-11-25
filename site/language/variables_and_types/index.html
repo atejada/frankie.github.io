@@ -545,6 +545,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#reserved-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reserved Names
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#constants" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2462,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#reserved-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reserved Names
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#constants" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2604,6 +2626,9 @@
 <span class="w">  </span><span class="nb">puts</span><span class="w"> </span><span class="s2">&quot;</span><span class="si">#{</span><span class="n">city</span><span class="si">}</span><span class="s2">, </span><span class="si">#{</span><span class="n">country</span><span class="si">}</span><span class="s2">&quot;</span>
 <span class="k">end</span>
 </code></pre></div>
+<hr />
+<h2 id="reserved-names">Reserved Names</h2>
+<p><code>p</code> is the debug-print shortcut (<code>p 5</code> prints <code>(Integer) 5</code>), so don't use it as a variable or parameter name — <code>p = 5</code> and <code>def f(p)</code> are parse errors. <code>stitch</code> and <code>require</code> are also fully reserved. Pick a different name (<code>pos</code>, <code>prev</code>, <code>item</code>) instead.</p>
 <hr />
 <h2 id="constants"><code>Constants</code></h2>
 <p>Names written in <code>UPPER_SNAKE_CASE</code> are treated as constants. Reassignment prints a warning and the original value is preserved.</p>

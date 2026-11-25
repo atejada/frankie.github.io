@@ -69,6 +69,12 @@ end
 
 ---
 
+## Reserved Names
+
+`p` is the debug-print shortcut (`p 5` prints `(Integer) 5`), so don't use it as a variable or parameter name — `p = 5` and `def f(p)` are parse errors. `stitch` and `require` are also fully reserved. Pick a different name (`pos`, `prev`, `item`) instead.
+
+---
+
 ## `Constants`
 
 Names written in `UPPER_SNAKE_CASE` are treated as constants. Reassignment prints a warning and the original value is preserved.
