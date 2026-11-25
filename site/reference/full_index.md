@@ -1,6 +1,6 @@
 # Full Stdlib Index
 
-Every function, method, and operator available in Frankie v1.22.3. All are available without any import.
+Every function, method, and operator available in Frankie v1.22.4. All are available without any import.
 
 ---
 

@@ -15,7 +15,7 @@ The easiest path if you're on a Mac or Linux box with Homebrew. Frankie ships as
 brew tap atejada/frankie
 brew trust atejada/frankie     # Homebrew 6.0+: third-party taps need explicit trust
 brew install frankie
-frankiec version                # Frankie v1.22.3
+frankiec version                # Frankie v1.22.4
 ```
 
 One-liner alternative (auto-taps and trusts just this formula):

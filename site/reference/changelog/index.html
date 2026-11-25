@@ -2193,6 +2193,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v1224-2026-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v1.22.4 (2026) — Patch
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.22.4 (2026) — Patch">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#python-keyword-names-no-longer-crash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python-keyword names no longer crash
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v1223-2026-patch" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3592,6 +3620,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#v1224-2026-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v1.22.4 (2026) — Patch
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1.22.4 (2026) — Patch">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#python-keyword-names-no-longer-crash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python-keyword names no longer crash
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#v1223-2026-patch" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4938,6 +4994,13 @@
 
 
 <h1 id="changelog">Changelog</h1>
+<h2 id="v1224-2026-patch">v1.22.4 (2026) — Patch</h2>
+<h3 id="python-keyword-names-no-longer-crash">Python-keyword names no longer crash</h3>
+<ul>
+<li><strong>Python-keyword names crashed in more places.</strong> Using a name like <code>pass</code>, <code>class</code> or <code>global</code> as a <code>for</code> loop variable, a destructuring target (<code>a, b = ...</code> / <code>{x, y} = hash</code>), a lambda parameter or a <code>rescue</code> variable generated invalid Python. These now go through the same <code>_py_safe()</code> mangling as ordinary assignments.</li>
+</ul>
+<p>No new syntax, no stdlib/stitch signature changes — the language freeze for The Book of Frankie stays in effect.</p>
+<hr />
 <h2 id="v1223-2026-patch">v1.22.3 (2026) — Patch</h2>
 <h3 id="frankiec-fmt-no-longer-eats-your-comments"><code>frankiec fmt</code> no longer eats your comments</h3>
 <ul>

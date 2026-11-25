@@ -2,7 +2,7 @@
 
 ![Frankie Logo](img/The Frankie Programming Language.png)
 
-<div align="center"><h2>Latest version: <a href="https://github.com/atejada/Frankie/releases/tag/v1.22.3">Frankie v1.22.3</a></h2></div>
+<div align="center"><h2>Latest version: <a href="https://github.com/atejada/Frankie/releases/tag/v1.22.4">Frankie v1.22.4</a></h2></div>
 
 <h2>A procedural programming language lovingly stitched together from Ruby, Python, R, and Fortran. Zero dependencies. Proudly monstrous.</h2>
 

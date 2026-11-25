@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.22.4 (2026) — Patch
+
+### Python-keyword names no longer crash
+
+- **Python-keyword names crashed in more places.** Using a name like `pass`, `class` or `global` as a `for` loop variable, a destructuring target (`a, b = ...` / `{x, y} = hash`), a lambda parameter or a `rescue` variable generated invalid Python. These now go through the same `_py_safe()` mangling as ordinary assignments.
+
+No new syntax, no stdlib/stitch signature changes — the language freeze for The Book of Frankie stays in effect.
+
+---
+
 ## v1.22.3 (2026) — Patch
 
 ### `frankiec fmt` no longer eats your comments
